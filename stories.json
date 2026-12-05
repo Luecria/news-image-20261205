@@ -1,0 +1,314 @@
+{
+  "date": "Saturday, 5 December 2026",
+  "leads": [
+    {
+      "claim": false,
+      "deck": "Bitcoin below $44,000, down ~17% in a day; Google and Mozilla ditch P-256 standard after NSA warning.",
+      "headline": "Crypto crash deepens as AI encryption warnings wipe hundreds of billions off crypto",
+      "kicker": "NEW YORK",
+      "source": "Reuters"
+    },
+    {
+      "claim": false,
+      "deck": "Tributes pour in for the legendary investor.",
+      "headline": "Warren Buffett dies at 96",
+      "kicker": "OMAHA",
+      "source": "Reuters"
+    },
+    {
+      "claim": false,
+      "deck": "Testimony transcript released; Trump defends him as shares tumble.",
+      "headline": "Nvidia chief Jensen Huang grilled by US Senate over China chip claims",
+      "kicker": "WASHINGTON",
+      "source": "Reuters"
+    }
+  ],
+  "sections": [
+    {
+      "name": "NORTH AMERICA",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Trump signs orders renaming California forest and peak after John Wayne",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "ICE agent shoots man in San Antonio amid deportation drive",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Ex-Trump adviser John Bolton jailed six months for mishandling classified material",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Trump posthumously pardons jazz legend Billie Holiday",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Nearly 30 million Americans without health insurance in 2026, CDC says",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Bank of Canada to raise rates on 9 December, second straight hike",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "US women's team stunned 1-0 by Jamaica ahead of World Cup",
+          "source": "Reuters"
+        }
+      ]
+    },
+    {
+      "name": "EUROPE",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Five killed in explosion at Russian nuclear centre in Sarov",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Russia strikes Kyiv shopping centre as attacks intensify",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Ukraine's allies vow tougher clampdown on Russia's 'shadow fleet'",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Moscow's claims of fake Burnham-Macron call 'a new low', UK and France say",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Germany orders emergency IRIS-T missile deliveries to Ukraine",
+          "source": "Artesh"
+        },
+        {
+          "claim": false,
+          "headline": "Girl dies after Channel small-boat crossing attempt",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "UK-EU youth travel scheme places revealed",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Norway ousts Nobel Peace Prize chair in rare move",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLE EAST",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Race to form new Israeli government hit by Bennett ultimatum",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Newborn dies of cold in Gaza tent as winter floods hit camps",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Guterres urges Israel to lift Gaza aid curbs as floods hit 67 sites",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Houthis target Riyadh for third consecutive night",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": true,
+          "headline": "Israeli army kills at least four near southern Syria buffer zone",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Beirut protests intensify as Hezbollah weapons case goes to court",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "UN says Israel and Hezbollah may have committed war crimes in Lebanon",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "name": "AFRICA",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Gambia votes as migrants hope next president creates jobs",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Senegal migrant boat tragedy: more than 100 feared dead",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Four children among 23 migrants dead after boat sinks off Tunisia",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Mosquitoes swarm Khartoum as authorities step up control",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Nigerian lawmakers seek audit of Chinese businesses",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Botswana investigates deaths of over 40 elephants",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Malawi motorists spend days in queues as shortages bite",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Botswana Star diamond set for world tour before auction",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "name": "LATIN AMERICA",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Colombia arrests three linked to bombing attacks on media outlets",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Jet drops leaflets over Havana calling for free elections",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Mystery planes over Havana concern Cuba",
+          "source": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "name": "ASIA-PACIFIC",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Delhi air so toxic families limit children's time outside",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Modi's bills to dramatically expand parliament cleared",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "China cracks down on microdrama tropes as industry booms",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Nepal confirms thousands more deaths from August floods",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Daughter of Uzbekistan's president elected party leader",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Iran hosts ECO summit months into war",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Taliban women's names claim 'complicated', BBC Verify finds",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Record El Nino pushes global temperatures to new heights",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Abby Choi murder case shakes Hong Kong",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "name": "WORLD",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Strongest El Nino on record to peak in Dec-Jan, UN warns",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "OPEC+ keeps targets unchanged as oil prices fall",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Fed may hike next week as US economy stays resilient",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Yen slumps past 161 per dollar to four-month low",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Lewis Hamilton urges urgent flood relief effort in Gaza",
+          "source": "Al Jazeera"
+        }
+      ]
+    }
+  ],
+  "title": "THE WORLD"
+}
