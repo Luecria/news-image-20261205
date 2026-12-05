@@ -254,7 +254,7 @@ class WorldFrontPage:
         self.paint_rule(y, 3)
         return y + 12
 
-    def check_text_geometry(self):
+    def verify_text_bounds_and_overlaps(self):
         for left, top, right, bottom in self.text_boxes:
             assert BORDER_INSET < left <= right < CANVAS_EDGE - BORDER_INSET
             assert BORDER_INSET < top <= bottom < CANVAS_EDGE - BORDER_INSET
@@ -272,7 +272,7 @@ class WorldFrontPage:
         points, columns, trials = self.paint_regional_columns(start_y)
         self.paint_rule(FOOTER_Y)
         self.paint_centered(FOOTER_Y + 8, PUBLICATION_NOTE, typeface("DejaVuSans", 10), SOURCE_COLOR)
-        self.check_text_geometry()
+        self.verify_text_bounds_and_overlaps()
         return {
             "story_font": points, "regions_top": start_y, "footer_rule": FOOTER_Y,
             "columns": columns, "font_attempts": trials, "stories": len(self.items),

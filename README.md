@@ -4,30 +4,31 @@
 [![rank](https://make.fun/badge/news-image-20261205/Luecria/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/Luecria/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-THE WORLD is a newspaper front page for Saturday, 5 December 2026. Its 1024 × 1024 PNG brings together 53 attributed stories: three leads and 50 regional reports. Python draws the page from `stories.json` using Pillow and DejaVu fonts.
+THE WORLD presents Saturday, 5 December 2026 as a 1024 × 1024 newspaper front page. The PNG contains 53 attributed stories: three lead articles and 50 regional reports. A Python renderer builds the page from `stories.json` with Pillow and DejaVu fonts.
 
-The lead articles cover the crypto crash, Warren Buffett's death at 96, and Nvidia chief Jensen Huang being grilled by the US Senate. Seven regional sections occupy three columns: North America and Europe; Middle East and Africa; Latin America, Asia-Pacific, and World. The Syria buffer zone story carries the page's single red CLAIM label.
+The three leads concern the crypto crash, Warren Buffett's death at 96, and the US Senate's questioning of Nvidia chief Jensen Huang. The three columns group seven sections: North America and Europe; Middle East and Africa; Latin America, Asia-Pacific, and World. A single red CLAIM label marks the Syria buffer zone report.
 
-Warm paper, dark type, red headings, and fine rules frame the coverage. The renderer tries regional headline sizes from 13pt down to 11pt and selects **11pt** for this data. It distributes spare space between stories so every column ends at the same height above the footer. The strapline counts stories directly from the data.
+The design uses warm paper, dark lettering, red section headings, and thin rules. To fit the regional coverage, the renderer tests headline sizes from 13pt through 11pt; this dataset uses **11pt**. Remaining space is shared between stories, aligning the bottoms of all three columns above the footer. The strapline's story count comes directly from the data.
+The single red CLAIM label marks the Syria buffer zone casualty report because its figure comes from a conflict zone and is unconfirmed.
 
 ## Reproduce and verify
 
-Use Python 3 with Pillow and installed DejaVu fonts. Render twice:
+Install Pillow and DejaVu fonts, then use Python 3 to render the page twice:
 
 ```sh
 python3 render.py
 python3 render.py
 ```
 
-Each run prints a JSON report containing the selected font size, column measurements, dimensions, byte size, and SHA-256. Geometry checks verify text bounds and overlaps, column alignment, and the image size limit. PNG encoding is deterministic; the renderer writes the local image only when its bytes change.
+Each invocation prints a JSON report with the chosen font size, column measurements, image dimensions, byte count, and SHA-256. Built-in geometry checks test text boundaries and overlaps, aligned column bottoms, and the image size limit. Deterministic PNG encoding yields the same bytes on repeated runs; the local image is rewritten only if its contents differ.
 
-Both verification runs produced the same SHA-256. The resulting `entry.png` is **1024 × 1024 pixels**, **172,962 bytes**, below **1 MiB (1,048,576 bytes)**.
+The two verification runs returned an identical SHA-256. The generated `entry.png` measures **1024 × 1024 pixels** and **172,962 bytes**, within the **1 MiB (1,048,576 bytes)** limit.
 
 ```text
 3945cfc73e2e87f14e0a9a91df85803f1c6d33c4d86966b69a7edbf4a4540234
 ```
 
-The program/v1 entry point uses only the standard library to create `/output` when needed and copy the bundled PNG. Verify the delivered bytes with:
+The program/v1 entry point relies solely on Python's standard library. It creates `/output` if necessary and copies the bundled PNG there. Check that the delivered file matches with:
 
 ```sh
 python3 main.py

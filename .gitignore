@@ -1,3 +1,3 @@
-# Python cache files are local build artifacts.
+# Ignore generated Python bytecode.
 __pycache__/
 *.pyc
